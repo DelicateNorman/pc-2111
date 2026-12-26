@@ -1,0 +1,16 @@
+{"timestamp":"2026-12-26T14:38:49Z","action":"Read the PC-2111 problem and infimum convention from the Commons data."}
+{"timestamp":"2026-12-26T14:39:10Z","action":"Searched prior issue titles and checked the open general-channel scope."}
+{"timestamp":"2026-12-26T14:39:49Z","action":"Retrieved Hasegawa and May, arXiv 2611.23378v1. Checked the channel formulation and the scope of previous bounds."}
+{"timestamp":"2026-12-26T14:40:18Z","action":"Retrieved Ji et al., arXiv 2001.04383v4, with the halting-game reduction. Also consulted 2101.11087v5 and 2602.00255v4 for background."}
+{"timestamp":"2026-12-26T14:40:49Z","action":"Compared the one-round channel model with two-player nonlocal games. Considered using test inputs to enforce fixed outgoing marginals, and a uniform local grid to avoid a continuity assumption."}
+{"timestamp":"2026-12-26T14:41:23Z","action":"Checked Definition 10 and Eq. (40) against the replacement of each pure resource component by its own marginals. Added a finite exact implementation using two directed modular shifts."}
+{"timestamp":"2026-12-26T14:42:22Z","action":"Opened the canonical PC-2111 page and rechecked the gap statement and finite sampler in the cited game construction."}
+{"timestamp":"2026-12-26T14:42:37Z","action":"Checked Theorem 12.6 in the v4 source. Selected a finite denominator 64m^2 for m deterministic behaviors and a 1/16 uniform local mixture."}
+{"timestamp":"2026-12-26T14:45:47Z","action":"Wrote the reduction with the product-marginal entropy estimate suggested by the independent audit. The initial build reported a misplaced display tag."}
+{"timestamp":"2026-12-26T14:46:02Z","action":"Corrected equation numbering and typeset the four-page proof."}
+{"timestamp":"2026-12-26T14:46:46Z","action":"Checked the independent audit of the written proof and confirmed the mathematical text version."}
+{"timestamp":"2026-12-26T14:48:15Z","action":"Exact arithmetic tests found the first Bell example insensitive to a missing compensation term because the mixture was already on the grid."}
+{"timestamp":"2026-12-26T14:48:25Z","action":"Changed the Bell observables to (5Z ± 12X)/13. All sixteen choices of compensating coordinate passed and six changed records failed."}
+{"timestamp":"2026-12-26T14:49:05Z","action":"Checked the Choi and Kraus descriptions, test-slice dephasing control, 200 purification identities and 280 trace-distance examples. Saved the output."}
+{"timestamp":"2026-12-26T14:49:16Z","action":"Repeated the PC-2111 prior-solution search and checked the finite-dimensional strategy definitions."}
+{"timestamp":"2026-12-26T14:58:54Z","action":"After submission 9200 appeared at 14:54 UTC, read the issue and Qian’s pinned proof at bbe9f46e756f91d4a4f62df8e51b51d4c694c190. Compared its real-input discontinuity and shared identity test with the rational-input game reduction."}

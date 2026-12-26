@@ -1,0 +1,7 @@
+routing sizes 1..14, coherent matrix units and readout passed
+padded CHSH score 95/104 signed min -17/52
+all 16 final-coordinate choices passed
+six changed controls rejected
+two Choi and test-slice checks, dephasing control, rational strategy verified
+largest of 200 reconstructed post-exchange vector errors 1.7123865742961065e-15
+Schmidt tests 280
